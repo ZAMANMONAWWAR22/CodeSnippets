@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSnippets — Code Library</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated background orbs -->
+    <div class="bg-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <header>
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-code"></i> CodeSnippets
+        </a>
+        <div class="nav-actions">
+            <a href="admin.php" class="btn btn-outline">
+                <i class="fa-solid fa-shield-halved"></i> Admin
+            </a>
+            <button id="themeToggle" class="btn-icon" title="Toggle Theme"></button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-eyebrow">
+            <i class="fa-solid fa-bolt"></i> Developer Toolkit
+        </div>
+        <h1>Your Code.<br><span class="gradient-text">Your Library.</span></h1>
+        <p>Store, organize, and instantly copy your most-used snippets. One click, ready to paste.</p>
+    </section>
+
+    <!-- Stats -->
+    <div class="stats-bar" id="stats-section">
+        <div class="stat-item">
+            <div class="stat-value" id="stat-total">—</div>
+            <div class="stat-label">Snippets</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-value" id="stat-langs">—</div>
+            <div class="stat-label">Languages</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-value" id="stat-copies">—</div>
+            <div class="stat-label">Total Copies</div>
+        </div>
+    </div>
+
+    <main class="container" id="snippets">
+        <div class="toolbar">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search by title, language, or category...">
+            </div>
+        </div>
+
+        <!-- Dynamic filter pills -->
+        <div id="filter-pills" class="filter-pills"></div>
+
+        <!-- Snippet grid -->
+        <div id="snippets-grid" class="snippets-grid"></div>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-php.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-jsx.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-sql.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
